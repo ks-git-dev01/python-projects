@@ -1,0 +1,5 @@
+order_id,order_date,product_id,quantity,sales,city,reason
+1,01-01-2023,100,,50000,Hyderabd,city is not correct ; quantity is empty
+,,,,,,
+,,,,,,
+,,,,,,

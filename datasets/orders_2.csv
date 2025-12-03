@@ -1,0 +1,5 @@
+order_id,order_date,product_id,quantity,sales,city
+5,01-01-2023,100,1,50000,Bangalore
+6,01-02-2023,200,2,9000,Mumbai
+7,03-01-2023,200,1,4500,Mumbai
+8,04-01-2023,500,3,30000,Bangalore
