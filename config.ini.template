@@ -1,0 +1,9 @@
+[aws]
+aws_access_key_id = *******************
+aws_secret_access_key = ************************
+region = ap-south-1
+
+[gmail]
+sender = your_email@example.com
+receiver = receiver@example.com
+app_password = ****************
